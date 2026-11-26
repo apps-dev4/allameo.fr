@@ -1409,12 +1409,12 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
   border: 3px solid var(--ink);
   border-radius: 999px;
   background: #25D366;
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-sm);
   transition: transform .12s ease, box-shadow .12s ease;
 }
 .wa-flottant svg { width: 30px; height: 30px; fill: var(--ink); }
-.wa-flottant:hover  { transform: translate(2px, 2px); box-shadow: var(--shadow-sm); }
-.wa-flottant:active { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); }
+.wa-flottant:hover  { transform: translate(1px, 1px); box-shadow: 2px 2px 0 var(--ink); }
+.wa-flottant:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); }
 
 .wa-entete > a { display: inline-flex; align-items: center; gap: .4rem; }
 .wa-entete svg { width: 19px; height: 19px; fill: #128C7E; }
