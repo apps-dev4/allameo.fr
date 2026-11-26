@@ -1393,3 +1393,34 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
 @media (max-width: 560px) {
   .demo-tabs { margin-inline: -.9rem; padding-inline: .9rem; }
 }
+
+/* Contact WhatsApp. Pastille fixe en bas à gauche sur mobile, entrée de menu en desktop.
+   Les deux sont injectés par site.js, donc présents sur les 61 pages sans les éditer. */
+.wa-flottant {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 60;
+  display: none;
+  width: 56px;
+  height: 56px;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  background: #25D366;
+  box-shadow: var(--shadow-md);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.wa-flottant svg { width: 30px; height: 30px; fill: var(--ink); }
+.wa-flottant:hover  { transform: translate(2px, 2px); box-shadow: var(--shadow-sm); }
+.wa-flottant:active { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); }
+
+.wa-entete > a { display: inline-flex; align-items: center; gap: .4rem; }
+.wa-entete svg { width: 19px; height: 19px; fill: #128C7E; }
+
+/* Sous 900 px le menu se replie : la pastille prend le relais. */
+@media (max-width: 900px) {
+  .wa-flottant { display: flex; }
+  .wa-entete { display: none; }
+}
